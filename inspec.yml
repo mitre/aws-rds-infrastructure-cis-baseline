@@ -4,7 +4,7 @@ maintainer: MITRE InSpec Team
 copyright: The MITRE Corporation, 2019
 copyright_email: saf@groups.mitre.org
 license: Apache-2.0
-summary: 'InSpec Validation Profile for AWS RDS Infrastructure CIS'
+summary: "InSpec profile with tests mapped to the CIS Amazon Web Services Three-tier Web Architecture Benchmark"
 version: 1.0.0
 inspec_version: ">= 4.0"
 
